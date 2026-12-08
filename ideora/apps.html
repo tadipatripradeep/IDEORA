@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Download official IDEORA apps including Versus Android APK, NovaCart E-Commerce ZIP, and Versus Web PWA.">
+  <meta name="theme-color" content="#070617">
+  <title>Apps &amp; Downloads | IDEORA — Where Ideas Come Alive</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpolygon points='18,2 33,11 33,25 18,34 3,25 3,11' fill='%230b0924' stroke='%231ff0e5' stroke-width='2.5'/%3E%3Ccircle cx='18' cy='18' r='4' fill='%23f528cb'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#apps-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <div class="aura-backdrop" aria-hidden="true">
+    <div class="aura-orb aura-orb--magenta"></div>
+    <div class="aura-orb aura-orb--cyan"></div>
+    <div class="aura-orb aura-orb--violet"></div>
+    <div class="aura-orb aura-orb--blue"></div>
+    <div class="aura-grid"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="shell-bar glass-surface">
+      <a href="index.html" class="brand-lockup" aria-label="IDEORA Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+          <defs>
+            <linearGradient id="ideora-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1ff0e5"/>
+              <stop offset="50%" stop-color="#8b5cf6"/>
+              <stop offset="100%" stop-color="#f528cb"/>
+            </linearGradient>
+          </defs>
+          <polygon points="18,2 33,11 33,25 18,34 3,25 3,11" fill="none" stroke="url(#ideora-logo-grad)" stroke-width="2.2"/>
+          <polygon points="18,8 27,13.5 27,22.5 18,28 9,22.5 9,13.5" fill="url(#ideora-logo-grad)" fill-opacity="0.24" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"/>
+          <circle cx="18" cy="18" r="3.2" fill="#1ff0e5"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">IDEORA</span>
+          <span class="brand-sub">IDEA + AURA</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="apps.html" class="nav-link is-active" aria-current="page">Apps</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="features.html" class="nav-link">Features</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="apps.html" class="btn btn-aura-pill">Get Started</a>
+        <button
+          type="button"
+          class="btn-icon nav-toggle"
+          aria-label="Open navigation menu"
+          command="show-modal"
+          commandfor="mobile-nav-dialog"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <section class="content-section page-hero">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="section-kicker">App Storefront</p>
+          <h1 id="apps-heading" tabindex="-1" class="page-title">Download <span class="text-gradient">IDEORA Apps</span></h1>
+          <p class="section-sub">
+            Ready-to-run builds and packages crafted at IDEORA. Pick an Android APK or standalone web app to download directly.
+          </p>
+        </div>
+        <span class="status-pill">Direct Downloads</span>
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="apps-toolbar glass-surface">
+        <search class="apps-search">
+          <form id="apps-search-form" action="apps.html" method="GET">
+            <label for="app-search-input" class="visually-hidden">Search downloadable apps</label>
+            <input
+              type="search"
+              id="app-search-input"
+              name="q"
+              placeholder="Search apps (e.g. Versus, APK, NovaCart)..."
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+            >
+          </form>
+        </search>
+
+        <div class="filter-group" role="group" aria-label="Filter apps by platform">
+          <button type="button" class="filter-chip is-selected" data-filter="all" aria-pressed="true">All Releases</button>
+          <button type="button" class="filter-chip" data-filter="android" aria-pressed="false">Android APK</button>
+          <button type="button" class="filter-chip" data-filter="web" aria-pressed="false">Web &amp; PWA</button>
+        </div>
+      </div>
+
+      <!-- Apps Grid -->
+      <div id="apps-grid" class="cards-grid">
+        <article class="glass-card app-card" data-platform="android" data-app-id="versus-apk">
+          <div class="card-top">
+            <div class="app-badge-row">
+              <span class="platform-badge platform-badge--android">Android APK</span>
+              <span class="version-tag">v1.0</span>
+            </div>
+            <span class="size-tag">29.4 MB</span>
+          </div>
+
+          <div class="app-identity">
+            <div class="app-icon app-icon--versus" aria-hidden="true">VS</div>
+            <div>
+              <h2>Versus — 2P Arcade App</h2>
+              <p class="app-package">com.example &bull; Android 7.0+ (SDK 24+)</p>
+            </div>
+          </div>
+
+          <p class="card-desc">
+            Native Android wrapper for the Versus arcade featuring 114+ two-player mini-games on one phone, 1P vs AI, and WebRTC online multiplayer. Zero ads, zero tracking, offline-ready.
+          </p>
+
+          <ul class="tech-tags">
+            <li>Kotlin &amp; Compose</li>
+            <li>WebRTC P2P</li>
+            <li>114+ Games</li>
+            <li>Offline Ready</li>
+          </ul>
+
+          <div class="card-actions">
+            <a
+              href="downloads/versus-android-v1.0.apk"
+              download="versus-android-v1.0.apk"
+              class="btn btn-primary-glow download-btn"
+              data-app-name="Versus Android App (APK)"
+              data-app-id="versus-apk"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Download APK</span>
+            </a>
+            <button type="button" class="btn btn-glass-outline inspect-btn" data-inspect="versus-apk">
+              Install Guide
+            </button>
+          </div>
+          <p class="download-stat">Downloads: <strong data-count-for="versus-apk">0</strong></p>
+        </article>
+
+        <article class="glass-card app-card" data-platform="web" data-app-id="novacart-zip">
+          <div class="card-top">
+            <div class="app-badge-row">
+              <span class="platform-badge platform-badge--web">Web App ZIP</span>
+              <span class="version-tag">v1.0</span>
+            </div>
+            <span class="size-tag">Instant Run</span>
+          </div>
+
+          <div class="app-identity">
+            <div class="app-icon app-icon--novacart" aria-hidden="true">NC</div>
+            <div>
+              <h2>NovaCart — React E-Commerce</h2>
+              <p class="app-package">React 18 + Tailwind + Vite</p>
+            </div>
+          </div>
+
+          <p class="card-desc">
+            Complete modern e-commerce storefront with 12 curated products, live search &amp; sorting, Quick View modal, persistent wishlist, slide-out cart drawer, promo codes, and checkout receipt.
+          </p>
+
+          <ul class="tech-tags">
+            <li>React 18</li>
+            <li>Tailwind CSS</li>
+            <li>Cart &amp; Wishlist</li>
+            <li>Zero-Config HTML</li>
+          </ul>
+
+          <div class="card-actions">
+            <a
+              href="downloads/novacart-ecommerce-web.zip"
+              download="novacart-ecommerce-web.zip"
+              class="btn btn-primary-glow download-btn"
+              data-app-name="NovaCart E-Commerce Web App"
+              data-app-id="novacart-zip"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Download ZIP</span>
+            </a>
+            <button type="button" class="btn btn-glass-outline inspect-btn" data-inspect="novacart-zip">
+              How to Run
+            </button>
+          </div>
+          <p class="download-stat">Downloads: <strong data-count-for="novacart-zip">0</strong></p>
+        </article>
+
+        <article class="glass-card app-card" data-platform="web" data-app-id="versus-web-zip">
+          <div class="card-top">
+            <div class="app-badge-row">
+              <span class="platform-badge platform-badge--pwa">Web PWA ZIP</span>
+              <span class="version-tag">v1.0</span>
+            </div>
+            <span class="size-tag">Production Dist</span>
+          </div>
+
+          <div class="app-identity">
+            <div class="app-icon app-icon--pwa" aria-hidden="true">PW</div>
+            <div>
+              <h2>Versus — Offline Web PWA</h2>
+              <p class="app-package">TypeScript + Canvas 2D + Vite</p>
+            </div>
+          </div>
+
+          <p class="card-desc">
+            Compiled production PWA bundle of Versus. Runs offline in desktop or mobile browsers with a shared Canvas 2D renderer, multi-touch split-screen play, and room-code P2P sync.
+          </p>
+
+          <ul class="tech-tags">
+            <li>TypeScript</li>
+            <li>Canvas 2D</li>
+            <li>PWA Precached</li>
+            <li>MIT License</li>
+          </ul>
+
+          <div class="card-actions">
+            <a
+              href="downloads/versus-web-pwa.zip"
+              download="versus-web-pwa.zip"
+              class="btn btn-primary-glow download-btn"
+              data-app-name="Versus Web PWA Bundle"
+              data-app-id="versus-web-zip"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Download PWA</span>
+            </a>
+            <button type="button" class="btn btn-glass-outline inspect-btn" data-inspect="versus-web-zip">
+              Bundle Specs
+            </button>
+          </div>
+          <p class="download-stat">Downloads: <strong data-count-for="versus-web-zip">0</strong></p>
+        </article>
+      </div>
+
+      <p id="apps-empty-state" class="empty-state" hidden>
+        No matching apps found. Try clearing your search filter.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner glass-surface">
+      <div class="footer-brand">
+        <strong>IDEORA</strong>
+        <span>Where Ideas Come Alive. &bull; IDEA + AURA</span>
+      </div>
+      <p class="footer-note">A creative world filled with imagination, innovation and endless possibilities.</p>
+    </div>
+  </footer>
+
+  <dialog id="detail-dialog" class="aura-dialog" closedby="any" aria-labelledby="detail-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h1 id="detail-dialog-title">App Details</h1>
+        <form method="dialog">
+          <button type="submit" class="btn-icon dialog-close" aria-label="Close dialog">&times;</button>
+        </form>
+      </div>
+      <div id="detail-dialog-body" class="dialog-body"></div>
+      <div class="dialog-footer">
+        <a id="detail-dialog-download" href="apps.html" class="btn btn-primary-glow" hidden>Download Now</a>
+        <form method="dialog">
+          <button type="submit" class="btn btn-glass-outline" autofocus>Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="mobile-nav-dialog" class="aura-dialog aura-dialog--drawer" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h1 id="mobile-nav-title">IDEORA Menu</h1>
+        <form method="dialog">
+          <button type="submit" class="btn-icon dialog-close" aria-label="Close menu">&times;</button>
+        </form>
+      </div>
+      <nav aria-label="Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="apps.html" class="mobile-nav-link" aria-current="page">Apps &amp; Downloads</a></li>
+          <li><a href="projects.html" class="mobile-nav-link">Projects</a></li>
+          <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+          <li><a href="features.html" class="mobile-nav-link">Features &amp; FAQ</a></li>
+          <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

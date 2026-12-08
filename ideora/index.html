@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IDEORA (IDEA + AURA) — Where Ideas Come Alive. A creative world filled with imagination, innovation and endless possibilities.">
+  <meta name="theme-color" content="#070617">
+  <title>IDEORA — Where Ideas Come Alive | IDEA + AURA</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpolygon points='18,2 33,11 33,25 18,34 3,25 3,11' fill='%230b0924' stroke='%231ff0e5' stroke-width='2.5'/%3E%3Ccircle cx='18' cy='18' r='4' fill='%23f528cb'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#hero-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Ambient Neon Aura Backdrop -->
+  <div class="aura-backdrop" aria-hidden="true">
+    <div class="aura-orb aura-orb--magenta"></div>
+    <div class="aura-orb aura-orb--cyan"></div>
+    <div class="aura-orb aura-orb--violet"></div>
+    <div class="aura-orb aura-orb--blue"></div>
+    <div class="aura-grid"></div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="shell-bar glass-surface">
+      <a href="index.html" class="brand-lockup" aria-label="IDEORA Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+          <defs>
+            <linearGradient id="ideora-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1ff0e5"/>
+              <stop offset="50%" stop-color="#8b5cf6"/>
+              <stop offset="100%" stop-color="#f528cb"/>
+            </linearGradient>
+          </defs>
+          <polygon points="18,2 33,11 33,25 18,34 3,25 3,11" fill="none" stroke="url(#ideora-logo-grad)" stroke-width="2.2"/>
+          <polygon points="18,8 27,13.5 27,22.5 18,28 9,22.5 9,13.5" fill="url(#ideora-logo-grad)" fill-opacity="0.24" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"/>
+          <circle cx="18" cy="18" r="3.2" fill="#1ff0e5"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">IDEORA</span>
+          <span class="brand-sub">IDEA + AURA</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link is-active" aria-current="page">Home</a></li>
+          <li><a href="apps.html" class="nav-link">Apps</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="features.html" class="nav-link">Features</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="apps.html" class="btn btn-aura-pill">Get Started</a>
+        <button
+          type="button"
+          class="btn-icon nav-toggle"
+          aria-label="Open navigation menu"
+          command="show-modal"
+          commandfor="mobile-nav-dialog"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <!-- Hero Glass Frame -->
+    <section class="hero-section">
+      <div class="hero-window glass-frame">
+        <div class="hero-window-chrome" aria-hidden="true">
+          <div class="chrome-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="chrome-label">IDEORA // CREATIVE STUDIO &amp; APP HUB</span>
+          <span class="chrome-badge">IDEA + AURA</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>IDEA + AURA &bull; Where Ideas Come Alive</span>
+            </p>
+            <h1 id="hero-heading" tabindex="-1" class="hero-title">
+              IDEORA<br>
+              <span class="hero-title-sub">WHERE IDEAS<br><span class="text-gradient">COME ALIVE.</span></span>
+            </h1>
+            <p class="hero-lead">
+              A creative world filled with imagination, innovation and endless possibilities.
+              Explore our shipped web &amp; mobile products, and download ready-to-run apps straight from our studio.
+            </p>
+            <div class="hero-cta-row">
+              <a href="apps.html" class="btn btn-primary-glow">Download Apps</a>
+              <a href="projects.html" class="btn btn-glass-outline">View Portfolio</a>
+            </div>
+
+            <dl class="hero-metrics">
+              <div class="metric-chip">
+                <dt>Shipped Apps</dt>
+                <dd>3 Apps</dd>
+              </div>
+              <div class="metric-chip">
+                <dt>Arcade Modes</dt>
+                <dd>114+ Games</dd>
+              </div>
+              <div class="metric-chip">
+                <dt>Direct Builds</dt>
+                <dd>APK &amp; Web</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Interactive Holographic Crystal + Floating Glass Widgets -->
+          <div class="hero-visual" aria-label="Interactive IDEORA aura showcase">
+            <div class="crystal-stage" id="crystal-stage">
+              <div class="crystal-frame glass-panel">
+                <svg class="crystal-svg" viewBox="0 0 320 320" role="img" aria-label="Iridescent holographic crystal representing IDEORA">
+                  <defs>
+                    <linearGradient id="c-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#c4d9f8" stop-opacity="0.9"/>
+                      <stop offset="45%" stop-color="#e3d5fb" stop-opacity="0.88"/>
+                      <stop offset="100%" stop-color="#bcecf7" stop-opacity="0.9"/>
+                    </linearGradient>
+                    <linearGradient id="facet-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#7ef9f2"/>
+                      <stop offset="50%" stop-color="#a78bfa"/>
+                      <stop offset="100%" stop-color="#f472b6"/>
+                    </linearGradient>
+                    <linearGradient id="facet-2" x1="100%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#f0abfc"/>
+                      <stop offset="55%" stop-color="#60a5fa"/>
+                      <stop offset="100%" stop-color="#2dd4bf"/>
+                    </linearGradient>
+                    <linearGradient id="facet-3" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#8b5cf6"/>
+                      <stop offset="50%" stop-color="#ec4899"/>
+                      <stop offset="100%" stop-color="#67e8f9"/>
+                    </linearGradient>
+                    <linearGradient id="facet-4" x1="50%" y1="0%" x2="50%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+                      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.65"/>
+                    </linearGradient>
+                    <filter id="crystal-shadow" x="-20%" y="-20%" width="140%" height="140%">
+                      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#6d28d9" flood-opacity="0.35"/>
+                    </filter>
+                  </defs>
+                  <rect x="20" y="20" width="280" height="280" rx="28" fill="url(#c-bg)"/>
+                  <circle cx="160" cy="160" r="95" fill="#ffffff" fill-opacity="0.35"/>
+                  <g filter="url(#crystal-shadow)" class="crystal-poly">
+                    <polygon points="160,44 252,102 264,194 180,268 78,224 64,122" fill="url(#facet-1)" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+                    <polygon points="160,44 252,102 184,154 112,110" fill="url(#facet-4)" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1"/>
+                    <polygon points="160,44 112,110 64,122" fill="url(#facet-2)" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1"/>
+                    <polygon points="112,110 184,154 140,224 78,224 64,122" fill="url(#facet-2)" fill-opacity="0.92" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1"/>
+                    <polygon points="184,154 252,102 264,194 202,208" fill="url(#facet-3)" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1"/>
+                    <polygon points="184,154 202,208 180,268 140,224" fill="url(#facet-1)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.1"/>
+                    <polygon points="140,224 180,268 78,224" fill="url(#facet-3)" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1"/>
+                    <polygon points="202,208 264,194 180,268" fill="url(#facet-4)" fill-opacity="0.75" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1"/>
+                    <polygon points="112,110 184,154 140,224" fill="#ffffff" fill-opacity="0.32" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.2"/>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="float-widget float-trending glass-card">
+                <span class="trending-text">Trending</span>
+                <span aria-hidden="true">&#10024;</span>
+              </div>
+
+              <div class="float-widget float-switch glass-card" aria-hidden="true">
+                <span class="switch-track">
+                  <span class="switch-thumb"></span>
+                </span>
+              </div>
+
+              <div class="float-widget float-growth glass-card">
+                <div class="widget-head">
+                  <span class="widget-title">User Growth</span>
+                  <span class="widget-meta">Live</span>
+                </div>
+                <svg class="growth-chart" viewBox="0 0 210 92" role="img" aria-label="Growth trend chart from January to December">
+                  <g class="chart-grid" stroke="rgba(255,255,255,0.12)" stroke-width="1">
+                    <line x1="24" y1="14" x2="202" y2="14"/>
+                    <line x1="24" y1="34" x2="202" y2="34"/>
+                    <line x1="24" y1="54" x2="202" y2="54"/>
+                    <line x1="24" y1="74" x2="202" y2="74"/>
+                  </g>
+                  <g fill="rgba(255,255,255,0.55)" font-size="6.5" font-family="inherit">
+                    <text x="2" y="16">200</text>
+                    <text x="2" y="36">150</text>
+                    <text x="2" y="56">100</text>
+                    <text x="6" y="76">50</text>
+                    <text x="26" y="87">Jan</text>
+                    <text x="60" y="87">Mar</text>
+                    <text x="94" y="87">May</text>
+                    <text x="128" y="87">Sep</text>
+                    <text x="160" y="87">Nov</text>
+                    <text x="188" y="87">Dec</text>
+                  </g>
+                  <path d="M26 68 C42 44, 58 48, 74 52 C92 56, 102 36, 122 39 C140 42, 152 18, 170 25 C182 30, 192 22, 200 12" fill="none" stroke="#1ff0e5" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M26 70 C46 58, 60 66, 80 56 C98 47, 114 58, 134 50 C152 43, 166 56, 182 42 C190 36, 196 31, 200 26" fill="none" stroke="#f528cb" stroke-width="2.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <div class="float-widget float-teams glass-card">
+                <div class="rings-row">
+                  <div class="ring-stat" style="--pct: 40; --ring-color: #1ff0e5;">
+                    <svg viewBox="0 0 44 44" aria-hidden="true">
+                      <circle class="ring-bg" cx="22" cy="22" r="17"/>
+                      <circle class="ring-fg" cx="22" cy="22" r="17"/>
+                    </svg>
+                    <span>40</span>
+                  </div>
+                  <div class="ring-stat" style="--pct: 60; --ring-color: #a78bfa;">
+                    <svg viewBox="0 0 44 44" aria-hidden="true">
+                      <circle class="ring-bg" cx="22" cy="22" r="17"/>
+                      <circle class="ring-fg" cx="22" cy="22" r="17"/>
+                    </svg>
+                    <span>60</span>
+                  </div>
+                  <div class="ring-stat" style="--pct: 90; --ring-color: #f528cb;">
+                    <svg viewBox="0 0 44 44" aria-hidden="true">
+                      <circle class="ring-bg" cx="22" cy="22" r="17"/>
+                      <circle class="ring-fg" cx="22" cy="22" r="17"/>
+                    </svg>
+                    <span>90</span>
+                  </div>
+                </div>
+                <div class="teams-foot">
+                  <div class="avatar-stack" aria-hidden="true">
+                    <span class="avatar av-1">ID</span>
+                    <span class="avatar av-2">EO</span>
+                    <span class="avatar av-3">RA</span>
+                  </div>
+                  <span class="teams-label">Teams</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Essence: IDEA + AURA -->
+    <section class="content-section">
+      <div class="section-head">
+        <p class="section-kicker">Brand Essence</p>
+        <h2>IDEA <span class="text-gradient">+</span> AURA = IDEORA</h2>
+        <p class="section-sub">
+          A creative world filled with imagination, innovation and endless possibilities — turning raw sparks into products people can hold, run, and download.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="glass-card pillar-card">
+          <div class="pillar-icon pillar-icon--cyan" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2Zm-2 19h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Imagination</h3>
+          <p>Every IDEORA release starts with a bold human spark—reimagining everyday commerce, multiplayer play, and expressive interfaces.</p>
+        </article>
+
+        <article class="glass-card pillar-card">
+          <div class="pillar-icon pillar-icon--violet" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Zm0 9l8-4.5M12 12v9M12 12L4 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Innovation</h3>
+          <p>Built on modern web and native Android stacks—WebRTC peer-to-peer gaming, offline PWAs, React storefronts, and native Kotlin wrappers.</p>
+        </article>
+
+        <article class="glass-card pillar-card">
+          <div class="pillar-icon pillar-icon--magenta" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Endless Possibilities</h3>
+          <p>From instant browser experiences to direct APK downloads, our apps are packaged so anyone visiting IDEORA can download and run them immediately.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Quick Directory Across Pages -->
+    <section class="content-section">
+      <div class="section-head">
+        <p class="section-kicker">Explore IDEORA</p>
+        <h2>Jump to Any Studio Space</h2>
+      </div>
+      <div class="services-grid">
+        <article class="glass-card service-item">
+          <h3>Apps &amp; Downloads</h3>
+          <p>Download Versus Android APK, NovaCart E-Commerce ZIP, and Versus Web PWA directly.</p>
+          <p class="quick-link-row"><a href="apps.html" class="btn-text-link">Open Apps &rarr;</a></p>
+        </article>
+        <article class="glass-card service-item">
+          <h3>Shipped Projects</h3>
+          <p>Inspect the architecture and engineering behind every product built at IDEORA.</p>
+          <p class="quick-link-row"><a href="projects.html" class="btn-text-link">Open Projects &rarr;</a></p>
+        </article>
+        <article class="glass-card service-item">
+          <h3>Services &amp; Craft</h3>
+          <p>See how we build interactive web apps, Android packages, and modern UI systems.</p>
+          <p class="quick-link-row"><a href="services.html" class="btn-text-link">Open Services &rarr;</a></p>
+        </article>
+        <article class="glass-card service-item">
+          <h3>Features &amp; Contact</h3>
+          <p>Read installation FAQs or send your next product idea directly to our studio.</p>
+          <p class="quick-link-row"><a href="contact.html" class="btn-text-link">Contact Us &rarr;</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner glass-surface">
+      <div class="footer-brand">
+        <strong>IDEORA</strong>
+        <span>Where Ideas Come Alive. &bull; IDEA + AURA</span>
+      </div>
+      <p class="footer-note">A creative world filled with imagination, innovation and endless possibilities.</p>
+    </div>
+  </footer>
+
+  <!-- Native Modal: Mobile Navigation -->
+  <dialog id="mobile-nav-dialog" class="aura-dialog aura-dialog--drawer" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h1 id="mobile-nav-title">IDEORA Menu</h1>
+        <form method="dialog">
+          <button type="submit" class="btn-icon dialog-close" aria-label="Close menu">&times;</button>
+        </form>
+      </div>
+      <nav aria-label="Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link" aria-current="page">Home</a></li>
+          <li><a href="apps.html" class="mobile-nav-link">Apps &amp; Downloads</a></li>
+          <li><a href="projects.html" class="mobile-nav-link">Projects</a></li>
+          <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+          <li><a href="features.html" class="mobile-nav-link">Features &amp; FAQ</a></li>
+          <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

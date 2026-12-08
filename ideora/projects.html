@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore shipped web and mobile projects built under IDEORA.">
+  <meta name="theme-color" content="#070617">
+  <title>Projects | IDEORA — Where Ideas Come Alive</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpolygon points='18,2 33,11 33,25 18,34 3,25 3,11' fill='%230b0924' stroke='%231ff0e5' stroke-width='2.5'/%3E%3Ccircle cx='18' cy='18' r='4' fill='%23f528cb'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#projects-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <div class="aura-backdrop" aria-hidden="true">
+    <div class="aura-orb aura-orb--magenta"></div>
+    <div class="aura-orb aura-orb--cyan"></div>
+    <div class="aura-orb aura-orb--violet"></div>
+    <div class="aura-orb aura-orb--blue"></div>
+    <div class="aura-grid"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="shell-bar glass-surface">
+      <a href="index.html" class="brand-lockup" aria-label="IDEORA Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+          <defs>
+            <linearGradient id="ideora-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1ff0e5"/>
+              <stop offset="50%" stop-color="#8b5cf6"/>
+              <stop offset="100%" stop-color="#f528cb"/>
+            </linearGradient>
+          </defs>
+          <polygon points="18,2 33,11 33,25 18,34 3,25 3,11" fill="none" stroke="url(#ideora-logo-grad)" stroke-width="2.2"/>
+          <polygon points="18,8 27,13.5 27,22.5 18,28 9,22.5 9,13.5" fill="url(#ideora-logo-grad)" fill-opacity="0.24" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"/>
+          <circle cx="18" cy="18" r="3.2" fill="#1ff0e5"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">IDEORA</span>
+          <span class="brand-sub">IDEA + AURA</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="apps.html" class="nav-link">Apps</a></li>
+          <li><a href="projects.html" class="nav-link is-active" aria-current="page">Projects</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="features.html" class="nav-link">Features</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="apps.html" class="btn btn-aura-pill">Get Started</a>
+        <button
+          type="button"
+          class="btn-icon nav-toggle"
+          aria-label="Open navigation menu"
+          command="show-modal"
+          commandfor="mobile-nav-dialog"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <section class="content-section page-hero">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="section-kicker">Shipped Work</p>
+          <h1 id="projects-heading" tabindex="-1" class="page-title">Projects Built Under <span class="text-gradient">IDEORA</span></h1>
+          <p class="section-sub">
+            Every project below represents real engineering shipped across Android, React, TypeScript, and modern CSS design systems.
+          </p>
+        </div>
+        <a href="apps.html" class="btn btn-primary-glow">Download Builds</a>
+      </div>
+
+      <div class="projects-grid">
+        <article class="glass-card project-card">
+          <div class="project-preview project-preview--versus">
+            <span class="preview-pill">Android + WebRTC</span>
+            <span class="preview-title">VERSUS</span>
+          </div>
+          <div class="project-body">
+            <h2>Versus Multiplayer Arcade &amp; Android App</h2>
+            <p>
+              Built both the 114-game Canvas 2D PWA shell and the native Android Studio wrapper (<code>app-debug.apk</code>) with WebView asset bundling and WebRTC multiplayer support.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">Kotlin &bull; Compose &bull; TypeScript &bull; WebRTC</span>
+              <button type="button" class="btn-text-link inspect-btn" data-inspect="project-versus">Details &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card project-card">
+          <div class="project-preview project-preview--novacart">
+            <span class="preview-pill">React 18 + Tailwind</span>
+            <span class="preview-title">NOVACART</span>
+          </div>
+          <div class="project-body">
+            <h2>NovaCart E-Commerce Platform</h2>
+            <p>
+              Engineered a full retail storefront with dynamic catalog filtering, <code>SAVE20</code> / <code>SAVE10</code> / <code>FREESHIP</code> promo engine, persistent wishlist, and multi-step checkout flow.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">React 18 &bull; Vite &bull; Tailwind CSS</span>
+              <button type="button" class="btn-text-link inspect-btn" data-inspect="project-novacart">Details &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card project-card">
+          <div class="project-preview project-preview--ideora">
+            <span class="preview-pill">HTML + CSS + JS</span>
+            <span class="preview-title">IDEORA</span>
+          </div>
+          <div class="project-body">
+            <h2>IDEORA Aura Studio &amp; App Hub</h2>
+            <p>
+              Our flagship startup identity combining neon aura depth, frosted glassmorphic geometry, native modal overlays, and direct app distribution.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">Semantic HTML5 &bull; Modern CSS &bull; Vanilla JS</span>
+              <button type="button" class="btn-text-link inspect-btn" data-inspect="project-ideora">Details &rarr;</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner glass-surface">
+      <div class="footer-brand">
+        <strong>IDEORA</strong>
+        <span>Where Ideas Come Alive. &bull; IDEA + AURA</span>
+      </div>
+      <p class="footer-note">A creative world filled with imagination, innovation and endless possibilities.</p>
+    </div>
+  </footer>
+
+  <dialog id="detail-dialog" class="aura-dialog" closedby="any" aria-labelledby="detail-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h1 id="detail-dialog-title">Project Details</h1>
+        <form method="dialog">
+          <button type="submit" class="btn-icon dialog-close" aria-label="Close dialog">&times;</button>
+        </form>
+      </div>
+      <div id="detail-dialog-body" class="dialog-body"></div>
+      <div class="dialog-footer">
+        <a id="detail-dialog-download" href="apps.html" class="btn btn-primary-glow" hidden>Download Now</a>
+        <form method="dialog">
+          <button type="submit" class="btn btn-glass-outline" autofocus>Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="mobile-nav-dialog" class="aura-dialog aura-dialog--drawer" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h1 id="mobile-nav-title">IDEORA Menu</h1>
+        <form method="dialog">
+          <button type="submit" class="btn-icon dialog-close" aria-label="Close menu">&times;</button>
+        </form>
+      </div>
+      <nav aria-label="Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="apps.html" class="mobile-nav-link">Apps &amp; Downloads</a></li>
+          <li><a href="projects.html" class="mobile-nav-link" aria-current="page">Projects</a></li>
+          <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+          <li><a href="features.html" class="mobile-nav-link">Features &amp; FAQ</a></li>
+          <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
